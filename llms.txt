@@ -1,6 +1,10 @@
 # 비전401 (Vision401)
 
-> 비전401(Vision401)은 기업 홈페이지 제작·리뉴얼, ERP·업무 프로그램 개발, 업무 자동화, AI 챗봇 구축을 한 팀이 맡는 대한민국의 소프트웨어 개발 회사입니다. 구축부터 운영·유지보수까지 맡고, 대표가 직접 응대합니다.
+> 비전401(Vision401)은 기업 홈페이지 제작·리뉴얼, ERP·업무 프로그램 개발, 업무 자동화, AI 챗봇 구축을 한 팀이 맡는 대한민국의 소프트웨어 개발 협력사입니다. 구축부터 운영·유지보수까지 맡고, 대표가 직접 응대합니다.
+
+Vision401 (비전401) is a software development partner based in Seoul, South Korea. It builds and runs corporate websites, custom ERP and back-office systems, workflow automation and AI chatbots for businesses.
+
+동명 회사 주의: 미국의 401(k) 연금 컨설팅사 Vision401k(vision401k.com)와는 관계없는 회사입니다.
 
 - 사이트: https://vision401.com/
 - [비전401 공식 회사 소개](https://vision401.com/about/): 기업 홈페이지·맞춤형 ERP 개발, 수행 사례, 사업자 정보와 공식 연락처.
